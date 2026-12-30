@@ -11771,6 +11771,8 @@
   "384b3b4e3537cfde": [["count", "plural", { "other": ["GitHub に以前のリリース ", ["count"], " 件"] }]],
   "bf9b64067962d8fa": "変更内容",
   "bfb881c6040ecffa": [{ "i": 1, "v": "v" }, " の変更内容"],
+  "e5e8ba5c8b18773d": ["Resets in ", ["duration"]],
+  "3b83ac2c1d6ca9ae": "Usage limits",
   "bd552766bcbbe3b3": "デスクトップアプリ",
   "d34613bf880c6c24": "更新する項目はありません",
   "9f1635a2f4fa4dad": [["count", "plural", { "other": [["count"], " 台のマシンを更新しますか？"] }]],
