@@ -122,6 +122,20 @@
               chrome: "oklch(0.225975 0.031062 293.741)",
             },
           },
+          "t3-clawd": {
+            light: {
+              background: "oklch(0.981775 0.005392 95.099)",
+              foreground: "oklch(0.190839 0.001983 106.586)",
+              accent: "oklch(0.617148 0.137546 39.043)",
+              chrome: "oklch(0.965992 0.009326 99.984)",
+            },
+            dark: {
+              background: "oklch(0.213423 0 0)",
+              foreground: "oklch(0.952413 0.001331 286.374)",
+              accent: "oklch(0.67242 0.13084 38.756)",
+              chrome: "oklch(0.239292 0 0)",
+            },
+          },
         };
         const BUILT_IN_THEME_MODES = Object.fromEntries(
           Object.entries(BUILT_IN_THEME_PALETTES).map(([id, palettes]) => [
@@ -143,6 +157,7 @@
           "t3-ocean",
           "t3-ember",
           "t3-iris",
+          "t3-clawd",
         ];
         const setThemeColor = (color) => {
           for (const meta of document.querySelectorAll('meta[name="theme-color"]')) {
